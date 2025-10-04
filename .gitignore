@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.env
+*.venv/
+venv/
+ENV/
+env/
+pip-log.txt
+*.egg-info/
+dist/
+
+# Flask / general
+instance/
+.webassets-cache
+*.sqlite3
+
+# Editor/OS specific
+.vscode/
+.idea/
+.DS_Store
+*.log
+
+# Node/Next.js (if you have frontend in same repo)
+node_modules/
+.next/
+out/
